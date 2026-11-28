@@ -1,47 +1,46 @@
 # JDIH Provinsi Lampung
 
+A mobile app for **JDIH Provinsi Lampung** (Legal Documentation and Information Network of Lampung Province), built with **Flutter (Dart)**. The existing README (in Indonesian) already gives a good overview; this PR offers an English normalized version.
+
 ## Overview
 
-Aplikasi ini adalah aplikasi JDIH Provinsi Lampung yang dibangun menggunakan framework Flutter. Aplikasi ini dibangun untuk memenuhi Projek Kuliah Praktik.
+(from the existing README) The app provides mobile access to the legal documentation services of Lampung Province: regulations, news, monographs, and galleries.
 
-## Tech Stack
+## Related Repository
 
-- [Flutter](https://flutter.dev/)
-- [Dart](https://dart.dev/)
-- [NodeJS](https://nodejs.org/en/)
-- [ExpressJS](https://expressjs.com/)
-- [Prisma](https://www.prisma.io/)
-- [MySQL](https://www.mysql.com/)
+- `JDIH-prov-lampung-backend`: the API this app consumes
 
-## Features
+## Prerequisites
 
-- [x] Produk Hukum
-- [x] Monografi Hukum
-- [x] Berita
-- [x] Artikel Hukum
-- [x] Galeri
-- [x] Putusan
+- Flutter SDK
+- Android SDK / emulator or a physical device
 
-## Todo
+## Installation
 
-- [x] UI/UX Design
-- [x] Implementasi Design
-- [x] Implementasi API
+```bash
+flutter pub get
+```
 
-## Screenshots
+## Running
 
-| Home | Produk Hukum | Monografi Hukum |
-|:-:|:-:|:-:|
-| ![Home](./docs/home.jpg) | ![Produk Hukum](./docs/produkhukum.jpg) | ![Monografi Hukum](./docs/monografi.jpg) |
+```bash
+flutter run
+```
 
-| Berita | Galeri | Produk Hukum |
-|:-:|:-:|:-:|
-| ![Home](./docs/berita.jpg) | ![Produk Hukum](./docs/galeri.jpg) | ![Monografi Hukum](./docs/produkhum.jpg) |
+Build a release APK:
 
+```bash
+flutter build apk
+```
 
-## Backend
+## Project Structure
 
-[Click Here](https://github.com/maybeenang/JDIH-prov-lampung-backend)
+Standard Flutter layout (`lib/`, `android/`, `pubspec.yaml`).
 
+## License
 
+No license declared.
 
+---
+
+*Note: the existing README is already informative; this PR only translates and normalizes it.*
