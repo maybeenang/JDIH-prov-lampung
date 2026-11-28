@@ -1,14 +1,11 @@
 # JDIH Provinsi Lampung
 
-A mobile app for **JDIH Provinsi Lampung** (Legal Documentation and Information Network of Lampung Province), built with **Flutter (Dart)**. The existing README (in Indonesian) already gives a good overview; this PR offers an English normalized version.
+Mobile app for **JDIH Provinsi Lampung** (Legal Documentation and Information Network of Lampung Province), built with **Flutter (Dart)**. It consumes the JDIH backend API.
 
-## Overview
+## Features
 
-(from the existing README) The app provides mobile access to the legal documentation services of Lampung Province: regulations, news, monographs, and galleries.
-
-## Related Repository
-
-- `JDIH-prov-lampung-backend`: the API this app consumes
+- Browse legal documents (monographs), news, articles, and galleries
+- Android app with a clean Flutter layout
 
 ## Prerequisites
 
@@ -35,12 +32,17 @@ flutter build apk
 
 ## Project Structure
 
-Standard Flutter layout (`lib/`, `android/`, `pubspec.yaml`).
+```
+├── lib/                  # Dart source
+├── android/              # Android platform files
+├── pubspec.yaml          # Dependencies
+└── README.md
+```
+
+## Backend
+
+This app consumes the companion repository `JDIH-prov-lampung-backend`, which serves regulations, news, monographs, and gallery data.
 
 ## License
 
 No license declared.
-
----
-
-*Note: the existing README is already informative; this PR only translates and normalizes it.*
